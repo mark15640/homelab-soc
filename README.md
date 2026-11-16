@@ -14,10 +14,19 @@ Building the Network
       b) Creating VLAN20 rules: Create strong segmentation to prevent any north to south or east to west traffic
       image of VLAN20 workstation
 
-   2) Adding DC, Splunk, Workstations 
+   2) Adding DC, Splunk, Admin Workstation, and user Workstations: After adding the firewall it was time to build a mini work enviornment. For this work enviornment I decided on Windows Server 2025 to host my DC. All workstations (admin and users) are running Windows 11, and Splunk's Universal Forwarder installed onto every host. Not much to add here other than I created two users via Active Directory under JDOE and JSMITH as test dummy user accounts and ADMIN for my admin work station. 
+      
       
 Network Topology
    -
 <img width="1540" height="802" alt="Homelab Network Topology drawio (2)" src="https://github.com/user-attachments/assets/8e392d27-fa8a-4013-b96b-d3243078505c" />
 
+Firewall Hardening
+-
+
+User Hardening
+-
+
+Splunk (SPL)
+-
 
