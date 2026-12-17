@@ -16,8 +16,6 @@ _Screenshot of the OPNsense LAN rule set: coming soon_
 
 Goal: strong segmentation to prevent any north-south or east-west traffic from the workstation VLAN.
 
-**Rules created:**
-
-- _To be documented_
+Because this is a test environment, I blocked everything the workstations didn't need. They can reach the internet for web traffic and ping, but they can't reach my home network or open the Splunk and OPNsense web pages. On the server network, they can only reach the domain controller for logins and Splunk's log-receiving port.
 
 _Screenshot of the VLAN20 rule set: coming soon_
