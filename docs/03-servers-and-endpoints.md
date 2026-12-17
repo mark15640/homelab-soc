@@ -9,7 +9,7 @@ After the firewall was in place, it was time to build a mini work environment.
 | Host | OS | Notes |
 |------|----|-------|
 | Domain Controller | Windows Server 2025 | Active Directory |
-| Splunk | | SIEM |
+| Splunk | Ubuntu Server | SIEM |
 | Admin workstation | Windows 11 | Splunk Universal Forwarder installed |
 | User workstations | Windows 11 | Splunk Universal Forwarder installed |
 
