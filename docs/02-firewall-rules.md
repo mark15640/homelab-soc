@@ -4,7 +4,7 @@
 
 ## LAN rules (native VLAN)
 
-The LAN rules cover all native VLAN traffic: communication between the DC, the admin workstation, and Splunk over `vmbr1`. All traffic passing through the firewall on the native VLAN is also logged to Splunk.
+The LAN rules control traffic from the server network (the DC, admin workstation and Splunk) that passes through the firewall. Blocked traffic is logged and sent to Splunk.
 
 OPNsense reads these rules from top to bottom and uses the first match:
 
